@@ -1,2 +1,2 @@
 # Projet-SIR
-Initiation a la robotique mobile :
+Initiation à la robotique mobile : Recréer le robot cerf-volant de chez SkySails
